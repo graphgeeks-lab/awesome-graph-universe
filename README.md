@@ -189,6 +189,7 @@ Various ![Language](https://img.shields.io/badge/language-Javascript-blue) and !
 - [Cytoscape](https://js.cytoscape.org/) ![Language](https://img.shields.io/badge/language-Javascript-blue)
 - [EasyGraph](https://easy-graph.github.io/index.html) ![Language](https://img.shields.io/badge/language-Python-blue)
 - [GraphistryJS](https://github.com/graphistry/graphistry-js) ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Language](https://img.shields.io/badge/language-JavaScript-blue) ![Language](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white)  ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white) Open-source HTML, Node, React, vanilla JS library for quickly visualizing large-scale graph data in Graphistry, including with native GPU acceleration.
+- [GraphSpotlight](https://github.com/kwitosse/graphspotlight) ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Language](https://img.shields.io/badge/language-TypeScript-blue) Open-source library for drawing and exploring node-link graphs, with React and Vue components.
 - [iGraph](https://igraph.org/python/) ![Language](https://img.shields.io/badge/language-Python-blue)
 - [Linkurious, Ogma](https://resources.linkurious.com/ogma) ![Language](https://img.shields.io/badge/language-Javascript-blue)
 - [Graph Visualization for Python by Neo4j](https://pypi.org/project/neo4j-viz/) ![Language](https://img.shields.io/badge/language-Python-blue)
